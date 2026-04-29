@@ -19,4 +19,15 @@ vmem = psutil.virtual_memory()
 print(f"Total: {vmem.total / (1024**3):.2f} GB")
 print(f"Em uso: {vmem.used / (1024**3):.2f} GB ({vmem.percent}%)")
 print("\n")
+
+lista = ["Maganata", "Pedro", "Higor","Douglas", "João", "Nicolly"]
+
+
+print(lista)
+
+for i in lista:
+    print(i)
+
+print(lista[0])
+
 print()
